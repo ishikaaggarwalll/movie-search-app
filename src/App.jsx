@@ -35,12 +35,12 @@ const App=()=>{
         {error && <span>{error}</span>}
 
       <div className="movie-List">
-        { result && (result.Search.map((val)=>(
+        { result && (result.Error ? <h1>{result.Error}</h1> :(result.Search.map((val)=>(
           <div className="movie">
                  <img src={val.Poster} alt="" />
                  <h4>{val.Title}</h4>
           </div>)
-        ))}
+        )))}
       </div>
 
       </div>
